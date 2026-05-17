@@ -1,0 +1,15 @@
+{
+  "name": "linkedin-carousel-generator",
+  "version": "1.0.0",
+  "description": "Generate LinkedIn carousel PDFs from URLs using Claude + Puppeteer",
+  "main": "generate-carousel.js",
+  "scripts": {
+    "generate": "node generate-carousel.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "cheerio": "^1.0.0",
+    "puppeteer": "^22.0.0",
+    "dotenv": "^16.0.0"
+  }
+}
